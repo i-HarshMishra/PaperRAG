@@ -1,0 +1,63 @@
+# Local environment files; keep the safe template in Git.
+.env
+.env.*
+!.env.example
+
+# Local credentials and private keys.
+credentials.json
+client_secret*.json
+*.pem
+*.key
+
+# Python virtual environments, bytecode, and tool caches.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+build/
+*.egg
+
+# Node dependencies and generated frontend builds.
+node_modules/
+dist/
+.vite/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local uploads, runtime logs, and generated data.
+uploads/
+var/
+.run/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# Operating-system files.
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+
+# IDE and local tooling state.
+.idea/
+.fleet/
+.history/
+
+study.md
+plan.md
